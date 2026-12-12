@@ -10,7 +10,7 @@
 | [KnowEm](https://knowem.com) | Проверка ника как юзернейма и товарного знака |
 | [NameCheckr](https://www.namecheckr.com) | Универсальная проверка ников |
 | [User Sherlock](http://usersherlock.com) | Поиск ника на сайтах |
-| [User Searcher](https://usersearch.org) | Поиск по 2000+ ресурсов |
+| [UserSearch.com](https://usersearch.com/) | Поиск по имени пользователя, email и телефону. Часть поиска по никам бесплатна; полный доступ требует аккаунта, премиальные данные платные. |
 | [Instant Username](https://instantusername.com) | Быстрая проверка ника на ключевых платформах |
 | [Sherlock](https://github.com/sherlock-project/sherlock) | Консольный инструмент: поиск юзернейма по сотням сайтов |
 | [Maigret](https://github.com/soxoj/maigret) | Fork Sherlock с расширенными возможностями и проверкой сайтов |
